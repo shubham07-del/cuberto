@@ -1,0 +1,180 @@
+@font-face{
+    font-family: sus;
+    src: url(suisseintl-medium.ttf);
+}
+@font-face{
+    font-family: sus-mid;
+    src: url(suisseintl-light.ttf);
+}
+@font-face{
+    font-family: sus-bold;
+    src: url(suisseintl-bold.ttf);
+}
+@font-face{
+    font-family: sus-reg;
+    src: url(suisseintl-regular.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+*::selection{
+    color: white;
+    background-color: black;
+}
+html, body{
+height:100%;
+width: 100%;
+}
+body{
+  overflow-x: hidden;
+}
+.main{
+    width: 100%;
+}
+#home{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+}
+nav{
+    width: 100%;
+    height:60px;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:2.5vw 8vw ;
+    position: sticky;
+      top: 0;
+}
+
+nav img{
+    height: 3.8vw;
+}
+nav .right{
+    display: flex;
+    align-items: center;
+    gap: 2.8vw;
+}
+nav .right h4{
+    font-size: 1.1vw;
+    font-family: sus-mid;
+    letter-spacing: .06vw;
+    position: relative;
+    overflow: hidden;
+}
+nav .right h4 a{
+    text-decoration: none;
+    color: black;
+    position: relative;
+    z-index: 99;
+    
+}
+
+#hero{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+}
+.tag{
+    margin-top: 7%;
+    width: 100%;
+    display: flex;
+    
+    flex-direction: column;
+    align-items: center;
+}
+
+.tag h1{
+    line-height: 1;
+    font-size: 5.4vw;
+    font-family: sus-reg;
+    color: transparent;
+    -webkit-text-stroke: 0.1px black;
+}
+.tag h1 span{
+    
+    transition: all 0.2s ease;
+}
+.tag h1 span:hover{
+    color: black;
+}
+.description{
+    margin-top: 2vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.description h5{
+    font-family: sus-mid;
+    font-size: 1.5vw;
+    line-height: 1.3;
+    font-weight: 600;
+}
+#video {
+    width: 100%;
+    height: 26vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+video{
+    width: 82vw;
+    height: 90vh;
+    object-fit: cover;
+    border-radius: 10px;
+    pointer-events: none;
+}
+.whatwedo{
+    margin-top: 10%;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+.whatwedo .v1{
+    padding-left: 14vw;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.whatwedo .v1 video{
+    object-fit: cover;
+    width: 30vw;
+    height: 30vw;
+    pointer-events: none;
+}
+.whatwedo .since{
+    width: 80%;
+    display: flex;
+    margin: 0 0 0 8vw;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+.whatwedo .since p{
+    margin-left:0;
+    line-height: 1.2;
+    letter-spacing: .05vw;
+    width: 65%;
+    font-family: sus-reg;
+    font-size: 1.6vw;
+
+}
+.whatwedo .since .p2{
+    padding: 12px 0;
+      width: 65%;
+}
+.whatwedo .since button{
+    padding: 1.7vw 2vw;
+    margin-top: 20px;
+    border-radius: 50px;
+    border: 1px solid;
+    background-color: #fff;
+    font-size: 2vw;
+}
